@@ -18,6 +18,13 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "Wave - AI Powered Speech to Text",
   description: "Talk with your computer. AI powered speech to text. 100% free, private, on-device AI.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/wave-logo.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: "/wave-logo.png",
+  },
 };
 
 export default function RootLayout({
